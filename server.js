@@ -54,6 +54,10 @@ app.use((req, res) => {
   res.status(404).send('Not found');
 });
 
-app.listen(PORT, HOST, () => {
-  console.log(`Fog Vision listening at http://${HOST}:${PORT}`);
-});
+if (!process.env.VERCEL) {
+  app.listen(PORT, HOST, () => {
+    console.log(`Fog Vision listening at http://${HOST}:${PORT}`);
+  });
+}
+
+export default app;
