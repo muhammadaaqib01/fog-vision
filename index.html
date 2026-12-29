@@ -9,7 +9,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#000000">
-<meta name="description" content="Fog Vision is a free fog camera for your phone. Open it, tap Start, and see a foggy or dark road more clearly, live. No app to install. कोहरे में साफ़ देखने का कैमरा।">
+<meta name="description" content="Fog Vision is a free fog camera for your phone. Open it, tap Start, and see a foggy or dark road more clearly, live. No app to install. دھند میں صاف دیکھنے کا کیمرہ۔">
 <title>Fog Vision: Free Fog Camera for Your Phone (fogvision.in)</title>
 <link rel="canonical" href="https://fogvision.in/">
 <meta property="og:type" content="website">
@@ -22,7 +22,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://fogvision.in/#site","url":"https://fogvision.in/","name":"Fog Vision","alternateName":["FogVision","Fog Camera","fogvision.in"],"inLanguage":["en","hi"]},{"@type":"WebApplication","name":"Fog Vision","alternateName":"FogVision","url":"https://fogvision.in/","description":"Free fog camera that runs in the phone browser and makes a foggy or dark road easier to see, live.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android, iOS","browserRequirements":"Requires a camera and WebGL","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"license":"https://opensource.org/license/mit","image":"https://fogvision.in/share.jpg","sameAs":"https://github.com/nsisodiya/fog-vision","author":{"@type":"Person","name":"Narendra Sisodiya","url":"https://www.instagram.com/narendra_sisodiya_1983/"}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://fogvision.in/#site","url":"https://fogvision.in/","name":"Fog Vision","alternateName":["FogVision","Fog Camera","fogvision.in"],"inLanguage":["en","ur"]},{"@type":"WebApplication","name":"Fog Vision","alternateName":"FogVision","url":"https://fogvision.in/","description":"Free fog camera that runs in the phone browser and makes a foggy or dark road easier to see, live.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android, iOS","browserRequirements":"Requires a camera and WebGL","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"license":"https://opensource.org/license/mit","image":"https://fogvision.in/share.jpg","sameAs":"https://github.com/muhammadaaqib01/fog-vision","author":{"@type":"Person","name":"Muhammad Aqib","url":"https://www.instagram.com/aqib_0027/"}}]}
 </script>
 <!-- inline, so phones do not spend an extra request on it -->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23121216'/%3E%3Cpath d='M5 32 14 13h4l9 19z' fill='%2334353c'/%3E%3Cpath d='M15.5 14h1l.4 4h-1.800zM15 20h2l.5 5h-3zM14.300 27h3.400l.5 5h-4.400z' fill='%23ffb300'/%3E%3Cpath d='M4 9h20M8 12h19' stroke='%23dfe2e8' stroke-width='2' stroke-linecap='round' opacity='.75'/%3E%3C/svg%3E">
@@ -109,7 +109,9 @@ gtag('js', new Date());
   #camhelp p { color:#ccc; margin:0 0 8px; }
   #camhelp ol { margin:8px 0; padding-left:22px; }
   #camhelp li { margin:0 0 9px; }
-  #camhelp .hi { display:block; color:#b9b9b9; }
+  #camhelp .ur { display:block; color:#b9b9b9; text-align:right; line-height:1.65; }
+  #about [lang="ur"] { text-align:right; line-height:1.75; }
+  [lang="ur"] { font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Segoe UI",Tahoma,system-ui,sans-serif; }
   #camhelp button { width:100%; margin-top:6px; }
   #camhelp .tip { font-size:12.5px; color:#aaa; margin:10px 0 0; }
   /* while help is open, only the help, the title and the safety note stay */
@@ -125,6 +127,8 @@ gtag('js', new Date());
     background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5); }
   .igava span { display:flex; align-items:center; justify-content:center; width:100%; height:100%; border-radius:50%;
     background:#141416; border:2px solid #141416; font-weight:800; font-size:15px; letter-spacing:.5px; color:#fff; }
+  .igava img { display:block; width:100%; height:100%; border-radius:50%;
+    object-fit:cover; object-position:52% 38%; background:#141416; border:2px solid #141416; }
   .igtxt { flex:1; min-width:0; line-height:1.25; }
   .igtxt small { display:block; color:#aaa; font-size:11px; text-transform:uppercase; letter-spacing:.6px; }
   .igtxt b { display:block; font-size:15px; }
@@ -166,16 +170,16 @@ gtag('js', new Date());
   <span id="fps">-- fps</span>
 </div>
 
-<div id="tune"><div id="tuneCredit"><a class="igcard" href="https://www.instagram.com/narendra_sisodiya_1983/" target="_blank" rel="noopener" aria-label="Follow Narendra Sisodiya on Instagram"><span class="igava"><span>NS</span></span><span class="igtxt"><small>Built by</small><b>Narendra Sisodiya</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@narendra_sisodiya_1983</em></span><span class="igbtn">Follow</span></a><div class="oss">Free &amp; open source · MIT License <a href="https://github.com/nsisodiya/fog-vision" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Source on GitHub</a></div></div></div>
+<div id="tune"><div id="tuneCredit"><a class="igcard" href="https://www.instagram.com/aqib_0027/" target="_blank" rel="noopener" aria-label="Follow Muhammad Aqib on Instagram"><span class="igava"><img src="/assets/aistudio/IMG_3078_ddc28a7a.jpeg" alt="Muhammad Aqib"></span><span class="igtxt"><small>Built by</small><b>Muhammad Aqib</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@aqib_0027</em></span><span class="igbtn">Follow</span></a><div class="oss">Free &amp; open source · MIT License <a href="https://github.com/muhammadaaqib01/fog-vision" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Source on GitHub</a></div></div></div>
 
 <button id="zoom" aria-label="Zoom. Tap to go back to the full picture"></button>
 <button id="bInfo" aria-label="About Fog Vision"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 11v6"/><path d="M12 7.200v.1"/></svg></button>
 <div id="info" role="dialog" aria-modal="true" aria-labelledby="infoT"><div class="box">
   <button id="bInfoX" aria-label="Close">&times;</button>
   <h2 id="infoT">Fog Vision</h2>
-  <p>Makes a foggy road easier to see, live on your phone. Free, no app to install. Your camera video never leaves your phone.<br><span lang="hi">कोहरे में सड़क को साफ़ देखने में मदद। मुफ़्त, और वीडियो आपके फ़ोन में ही रहता है।</span></p>
-  <a class="igcard" href="https://www.instagram.com/narendra_sisodiya_1983/" target="_blank" rel="noopener" aria-label="Follow Narendra Sisodiya on Instagram"><span class="igava"><span>NS</span></span><span class="igtxt"><small>Built by</small><b>Narendra Sisodiya</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@narendra_sisodiya_1983</em></span><span class="igbtn">Follow</span></a>
-  <div class="oss">Free &amp; open source · MIT License <a href="https://github.com/nsisodiya/fog-vision" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Source on GitHub</a></div>
+  <p>Makes a foggy road easier to see, live on your phone. Free, no app to install. Your camera video never leaves your phone.<br><span lang="ur" dir="rtl">دھند میں سڑک کو صاف دیکھنے میں مدد۔ مفت، اور ویڈیو آپ کے فون میں ہی رہتی ہے۔</span></p>
+  <a class="igcard" href="https://www.instagram.com/aqib_0027/" target="_blank" rel="noopener" aria-label="Follow Muhammad Aqib on Instagram"><span class="igava"><img src="/assets/aistudio/IMG_3078_ddc28a7a.jpeg" alt="Muhammad Aqib"></span><span class="igtxt"><small>Built by</small><b>Muhammad Aqib</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@aqib_0027</em></span><span class="igbtn">Follow</span></a>
+  <div class="oss">Free &amp; open source · MIT License <a href="https://github.com/muhammadaaqib01/fog-vision" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Source on GitHub</a></div>
   <p class="site">The original is at <b>fogvision.in</b></p>
 </div></div>
 
@@ -184,24 +188,24 @@ gtag('js', new Date());
   <p>Real-time fog and low-light enhancement on your phone's rear camera. Everything runs on your device. Your camera video is never uploaded. We use Google to count visits.</p>
   <div class="safety"><b>Safety:</b> For a passenger or a dashboard-mounted phone. The driver should not hold or watch the screen.</div>
   <button class="big" id="bStart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.500h3.200L9 5h6l1.800 2.500H20a1.500 1.500 0 0 1 1.500 1.500v9A1.500 1.500 0 0 1 20 19.500H4A1.500 1.500 0 0 1 2.500 18V9A1.500 1.500 0 0 1 4 7.500z"/><circle cx="12" cy="13" r="3.600"/></svg><span id="bStartText">Start camera</span></button>
-  <div id="camhint">Your phone will ask for the camera. Tap <b>Allow</b>.<br><span lang="hi">फ़ोन कैमरे की अनुमति मांगेगा, <b>Allow</b> दबाएं।</span></div>
+  <div id="camhint">Your phone will ask for the camera. Tap <b>Allow</b>.<br><span lang="ur" dir="rtl">فون کیمرے کی اجازت مانگے گا، <b dir="ltr">Allow</b> دبائیں۔</span></div>
   <div id="camhelp" role="alert"></div>
   <button class="link" id="bTest">or test with a photo</button>
   <div id="err"></div>
   <small>This only enhances what the camera can already see. It does not replace fog lights, low speed or a safe following distance.</small>
-  <a class="igcard" href="https://www.instagram.com/narendra_sisodiya_1983/" target="_blank" rel="noopener" aria-label="Follow Narendra Sisodiya on Instagram"><span class="igava"><span>NS</span></span><span class="igtxt"><small>Built by</small><b>Narendra Sisodiya</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@narendra_sisodiya_1983</em></span><span class="igbtn">Follow</span></a>
-  <div class="oss">Free &amp; open source · MIT License <a href="https://github.com/nsisodiya/fog-vision" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Source on GitHub</a></div>
+  <a class="igcard" href="https://www.instagram.com/aqib_0027/" target="_blank" rel="noopener" aria-label="Follow Muhammad Aqib on Instagram"><span class="igava"><img src="/assets/aistudio/IMG_3078_ddc28a7a.jpeg" alt="Muhammad Aqib"></span><span class="igtxt"><small>Built by</small><b>Muhammad Aqib</b><em><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@aqib_0027</em></span><span class="igbtn">Follow</span></a>
+  <div class="oss">Free &amp; open source · MIT License <a href="https://github.com/muhammadaaqib01/fog-vision" target="_blank" rel="noopener"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>Source on GitHub</a></div>
   <section id="about">
     <h2>A free fog camera in your browser</h2>
     <p>Fog Vision (fogvision.in) takes the live picture from your phone's camera, reduces the haze and lifts the contrast, so road edges, lane lines and vehicles stand out more. There is no app to install.</p>
-    <h2 lang="hi">कोहरे में साफ़ देखने का कैमरा</h2>
-    <p lang="hi">Fog Vision आपके फ़ोन के कैमरे की तस्वीर से धुंध कम करता है, ताकि कोहरे में सड़क, लेन और गाड़ियां ज़्यादा साफ़ दिखें। यह मुफ़्त है और कोई ऐप इंस्टॉल नहीं करना पड़ता।</p>
+    <h2 lang="ur" dir="rtl">دھند میں صاف دیکھنے کا کیمرہ</h2>
+    <p lang="ur" dir="rtl"><span dir="ltr">Fog Vision</span> آپ کے فون کے کیمرے کی تصویر سے دھند کم کرتا ہے، تاکہ دھند میں سڑک، لین اور گاڑیاں زیادہ صاف دکھائی دیں۔ یہ مفت ہے اور کوئی ایپ انسٹال نہیں کرنی پڑتی۔</p>
     <h2>Questions</h2>
     <details><summary>How do I use it?</summary><p>Open fogvision.in on your phone, tap Start camera and choose Allow. Then pick Light fog, Dense fog, Lane assist or Night boost at the top. Pinch with two fingers to zoom in. The buttons hide by themselves; tap the screen to bring them back.</p></details>
     <details><summary>Can it see through thick fog?</summary><p>No. It makes faint things easier to see, but it cannot show what the camera did not capture. Drive slowly and use your fog lights.</p></details>
     <details><summary>Does it work on Android and iPhone?</summary><p>Yes, in an up-to-date Chrome or Safari.</p></details>
     <details><summary>Is my video uploaded?</summary><p>No. The picture is processed on your phone and never leaves it.</p></details>
-    <details><summary>Who made it?</summary><p>Narendra Sisodiya. The code is open source, and the <a href="https://github.com/nsisodiya/fog-vision/blob/main/paper/fog-vision-paper.pdf" target="_blank" rel="noopener">technical paper</a> explains how it works.</p></details>
+    <details><summary>Who made it?</summary><p>Muhammad Aqib. The code is open source on <a href="https://github.com/muhammadaaqib01/fog-vision" target="_blank" rel="noopener">GitHub</a>.</p></details>
   </section>
 </div>
 
@@ -683,22 +687,22 @@ var CAM_FAIL = { NotAllowedError:'denied', SecurityError:'denied', NotFoundError
 
 // Help after a refusal. A closed pop-up only needs another tap; a real block needs the phone's settings.
 var refused = false, camPerm = null, iOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
-function step(en, hi) { return '<li>' + en + '<span class="hi" lang="hi">' + hi + '</span></li>'; }
+function step(en, ur) { return '<li>' + en + '<span class="ur" lang="ur" dir="rtl">' + ur + '</span></li>'; }
 function cameraHelp() {
   var show = function (blocked) {
-    var h, again = '<button class="big" id="bAgain">Try again / फिर से कोशिश करें</button>';
+    var h, again = '<button class="big" id="bAgain">Try again / <span lang="ur" dir="rtl">دوبارہ کوشش کریں</span></button>';
     if (!blocked) {
-      h = '<h2>Camera permission needed</h2><p>Tap the button, then choose <b>Allow</b>.<span class="hi" lang="hi">नीचे बटन दबाएं, फिर <b>Allow</b> चुनें।</span></p>' + again;
+      h = '<h2>Camera permission needed</h2><p>Tap the button, then choose <b>Allow</b>.<span class="ur" lang="ur" dir="rtl">نیچے بٹن دبائیں، پھر <b dir="ltr">Allow</b> منتخب کریں۔</span></p>' + again;
     } else {
-      h = '<h2>The camera is blocked</h2><p>Turn it on like this:<span class="hi" lang="hi">इसे ऐसे चालू करें:</span></p><ol>' + (iOS
-        ? step('Tap the small button beside the website address, then the <b>&hellip;</b> menu if you see one', 'वेबसाइट के पते के पास वाला छोटा बटन दबाएं, <b>&hellip;</b> दिखे तो उसे भी दबाएं') +
-          step('Open <b>Website Settings</b> and set <b>Camera</b> to <b>Allow</b>', '<b>Website Settings</b> खोलें और <b>Camera</b> को <b>Allow</b> करें')
-        : step('Tap the small icon just left of <b>fogvision.in</b> at the top', 'ऊपर <b>fogvision.in</b> के बाईं ओर वाला छोटा आइकन दबाएं') +
-          step('Open <b>Permissions</b> and turn on <b>Camera</b>', '<b>Permissions</b> खोलें और <b>Camera</b> चालू करें')) +
-        step('Come back here and tap <b>Try again</b>', 'यहां वापस आकर <b>Try again</b> दबाएं') + '</ol>' + again +
+      h = '<h2>The camera is blocked</h2><p>Turn it on like this:<span class="ur" lang="ur" dir="rtl">اسے ایسے آن کریں:</span></p><ol>' + (iOS
+        ? step('Tap the small button beside the website address, then the <b>&hellip;</b> menu if you see one', 'ویب سائٹ کے پتے کے پاس والا چھوٹا بٹن دبائیں، <b dir="ltr">&hellip;</b> نظر آئے تو اسے بھی دبائیں') +
+          step('Open <b>Website Settings</b> and set <b>Camera</b> to <b>Allow</b>', '<b dir="ltr">Website Settings</b> کھولیں اور <b dir="ltr">Camera</b> کو <b dir="ltr">Allow</b> کریں')
+        : step('Tap the small icon just left of <b>fogvision.in</b> at the top', 'اوپر <b dir="ltr">fogvision.in</b> کے بائیں طرف والا چھوٹا آئیکن دبائیں') +
+          step('Open <b>Permissions</b> and turn on <b>Camera</b>', '<b dir="ltr">Permissions</b> کھولیں اور <b dir="ltr">Camera</b> آن کریں')) +
+        step('Come back here and tap <b>Try again</b>', 'یہاں واپس آ کر <b dir="ltr">Try again</b> دبائیں') + '</ol>' + again +
         '<p class="tip">Still not working? ' + (iOS ? 'Open the phone&rsquo;s Settings, find your browser and allow Camera.' : 'Open the phone&rsquo;s Settings &rarr; Apps &rarr; your browser &rarr; Permissions &rarr; Camera &rarr; Allow.') + ' If you opened this inside another app, open <b>fogvision.in</b> in ' + (iOS ? 'Safari' : 'Chrome') + ' instead.</p>';
     }
-    $('camhelp').innerHTML = h + '<p class="tip">Your camera video stays on your phone. <span lang="hi">कैमरे का वीडियो आपके फ़ोन में ही रहता है।</span></p>';
+    $('camhelp').innerHTML = h + '<p class="tip">Your camera video stays on your phone. <span lang="ur" dir="rtl">کیمرے کی ویڈیو آپ کے فون میں ہی رہتی ہے۔</span></p>';
     $('bAgain').addEventListener('click', function () { $('bStart').click(); });
     startEl.classList.add('help'); startEl.scrollTop = 0;
     count(blocked ? 'camera_help_blocked' : 'camera_help_tap_again');

@@ -1,0 +1,5 @@
+{
+  "name": "Fog Vision",
+  "description": "Real-time fog and low-light enhancement for your phone camera using WebGL. Runs entirely on your device with no app to install.",
+  "requestFramePermissions": ["camera"]
+}

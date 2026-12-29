@@ -82,14 +82,14 @@ The hosted site (fogvision.in) uses Google Tag Manager to count visits. It never
 
 ## Author
 
-Built by **Narendra Sisodiya**. If you find it useful, follow me on Instagram: [@narendra_sisodiya_1983](https://www.instagram.com/narendra_sisodiya_1983/)
+Built by **Muhammad Aqib**. If you find it useful, follow me on Instagram: [@aqib_0027](https://www.instagram.com/aqib_0027/)
 
 ## Run locally
 
 It's one static file with no build step and no dependencies:
 
 ```sh
-git clone https://github.com/nsisodiya/fog-vision.git
+git clone https://github.com/muhammadaaqib01/fog-vision.git
 cd fog-vision
 python3 -m http.server 8000   # then open http://localhost:8000
 ```
@@ -98,7 +98,7 @@ Browsers only allow camera access on `https://` or `http://localhost`. To test o
 
 ## Contributing
 
-Issues and pull requests are welcome at https://github.com/nsisodiya/fog-vision. Please keep it a single self-contained `index.html` that runs on WebGL1 with RGBA8 textures, so it keeps working on every phone.
+Issues and pull requests are welcome at https://github.com/muhammadaaqib01/fog-vision. Please keep it a single self-contained `index.html` that runs on WebGL1 with RGBA8 textures, so it keeps working on every phone.
 
 ## License
 
